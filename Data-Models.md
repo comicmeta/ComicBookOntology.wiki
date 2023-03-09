@@ -1,3 +1,3 @@
-# Data Models
+# Publication
 
-## Sequence
+# Sequence
